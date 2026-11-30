@@ -1,0 +1,43 @@
+.bmi-page { display: flex; flex-direction: column; gap: 24px; }
+.bmi-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+
+.activity-options { display: flex; flex-direction: column; gap: 8px; }
+.activity-option {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 12px 14px; border-radius: 10px;
+  border: 1.5px solid #E4EAE4; cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.activity-option:hover { border-color: #76BD91; background: #F7FFF8; }
+.activity-selected { border-color: #153D35; background: #F0FDF4; }
+.activity-label { font-size: 0.875rem; font-weight: 600; color: #293B34; }
+.activity-desc { font-size: 0.75rem; color: #829088; }
+
+/* BMI Scale */
+.bmi-scale-wrap { display: flex; flex-direction: column; gap: 8px; }
+.bmi-scale-bar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; position: relative; }
+.bmi-scale-seg { height: 100%; }
+.bmi-scale-marker {
+  position: absolute; top: 50%; transform: translate(-50%, -50%);
+  width: 18px; height: 18px; border-radius: 50%;
+  border: 3px solid white; box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: left 0.8s ease;
+}
+.bmi-scale-labels {
+  display: flex; justify-content: space-between;
+  font-size: 0.72rem; color: #A8B5AF;
+}
+.bmi-scale-cats {
+  display: flex; justify-content: space-between;
+  font-size: 0.72rem; font-weight: 600;
+}
+.bmi-result { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; }
+.bmi-val { font-size: 2.4rem; font-weight: 800; color: #293B34; }
+.bmi-cat { font-size: 1rem; font-weight: 700; }
+
+.input-error { border-color: #E05C5C !important; }
+.spin { animation: spin 0.75s linear infinite; }
+
+@media (max-width: 768px) {
+  .bmi-layout { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,54 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Large datasets
+datasets/Food101/
+datasets/FoodSeg103/
+datasets/food101/
+datasets/foodseg103/
+
+# AI model weights
+models/weights/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+
+# Uploaded images
+uploads/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Cache files
+.cache/
+huggingface_cache/
+
+# Log files
+*.log
+
+# Temporary files
+.DS_Store
+Thumbs.db

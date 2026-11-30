@@ -1,0 +1,114 @@
+.navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 240px;
+  background: #1e293b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-logo { font-size: 1.8rem; }
+
+.navbar-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.user-name {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.navbar-links {
+  list-style: none;
+  padding: 16px 0;
+  flex: 1;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 20px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.15s;
+  border-left: 3px solid transparent;
+}
+
+.nav-link:hover {
+  color: #f1f5f9;
+  background: rgba(255,255,255,0.05);
+}
+
+.nav-link-active {
+  color: #f1f5f9;
+  background: rgba(37,99,235,0.2);
+  border-left-color: #2563eb;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    top: 0;
+    bottom: auto;
+    width: 100%;
+    height: 60px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 16px;
+  }
+
+  .navbar-brand { border-bottom: none; padding: 0; margin-right: auto; }
+  .navbar-user { display: none; }
+  .navbar-links {
+    display: flex;
+    padding: 0;
+    gap: 4px;
+  }
+
+  .nav-link {
+    padding: 8px 12px;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    font-size: 0.8rem;
+  }
+
+  .nav-link-active { border-bottom-color: #2563eb; border-left: none; }
+}
